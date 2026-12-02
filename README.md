@@ -16,7 +16,7 @@ no real patient data of any kind appears in this repository.
 | 1 | Variables, `;` vs no semicolon, `ans` | U1·L3 | `day01_variables.m` |
 | 2 | `clc`, `who` / `whos` / `clear` | U1·L3 | `day02_workspace.m` |
 | 3 | `class`, char vs string, `num2str`, `str2double`, `sprintf`, `strlength` | U1·L3 | `day03_datatypes.m` |
-| 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | `day04_commas_comments.m` |
+| 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | `day04_semicolon_continuation.m` |
 | 5 | Row and column vectors, colon operator, `linspace` | U1·L2–3 | `day05_vectors.m` |
 | 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `day06_matrices.m` |
 | 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `day07_elementwise.m` |
