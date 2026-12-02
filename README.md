@@ -1,0 +1,87 @@
+# Daily MATLAB Practice
+
+Fifty days of MATLAB practice for AI & Data Science / medical engineering at Amrita, one
+topic and one exercise a day. Every rung is anchored to a lecture of **23MAT106 Mathematics
+for Intelligent Systems I** — Unit 1 linear algebra, Unit 2 ODEs, Unit 3 probability, Unit 4
+quantum computing — so the practice follows the course instead of running beside it.
+
+Each file is the exercise as I wrote it, with the Command Window output pasted at the bottom
+as a comment block. All patients, readings and doses are synthetic and invented for practice;
+no real patient data of any kind appears in this repository.
+
+## Ladder (50 rungs)
+
+| Day | Topic | MIS anchor | File |
+|---|---|---|---|
+| 1 | Variables, `;` vs no semicolon, `ans` | U1·L3 | `day01_variables.m` |
+| 2 | `clc`, `who` / `whos` / `clear` | U1·L3 | `day02_workspace.m` |
+| 3 | `class`, char vs string, `num2str`, `str2double`, `sprintf`, `strlength` | U1·L3 | `day03_datatypes.m` |
+| 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | `day04_commas_comments.m` |
+| 5 | Row and column vectors, colon operator, `linspace` | U1·L2–3 | `day05_vectors.m` |
+| 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `day06_matrices.m` |
+| 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `day07_elementwise.m` |
+| 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | `day08_indexing.m` |
+| 9 | `dot`, `norm`, testing orthogonality | U1·L11 | `day09_dot_norm.m` |
+| 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | `day10_rank_rref.m` |
+| 11 | Independence test: stack vectors, compare `rank` with the count | U1·L4–6 | `day11_independence.m` |
+| 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | `day12_solve_linear_system.m` |
+| 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | `day13_projection.m` |
+| 14 | 2D rotation matrices, applied to points and plotted | U1·L14–15 | `day14_rotation_matrices.m` |
+| 15 | Characteristic equation `det(A - lam*I)`, then `eig` | U1·L16 | `day15_eigenvalues.m` |
+| 16 | Verifying `A*v = lam*v`, interpreting the eigenpair | U1·L17–18 | `day16_eigen_verify.m` |
+| 17 | `svd`, singular values, low-rank reconstruction and its error | U1·L19–20 | `day17_svd.m` |
+| 18 | Basis extraction with `orth` and `null`, pivot columns | U1·L9–10 | `day18_basis_orth_null.m` |
+| 19 | CR decomposition: columns times rows from the `rref` pivots | U1·L12–13 | `day19_cr_decomposition.m` |
+| 20 | `subplot`, labels, legend, title; plotting a feature matrix | U1 labs | `day20_subplot_plotting.m` |
+| 21 | `for` loop, accumulating a sum | U2·L24 | `day21_for_loop.m` |
+| 22 | `while` loop with a stopping tolerance | U2·L24–25 | `day22_while_loop.m` |
+| 23 | `if` / `elseif` / `else` on a reading | U2–U3 | `day23_if_else.m` |
+| 24 | Loop plus `if` to count abnormal readings | U3·L43 | `day24_loop_flag_abnormal.m` |
+| 25 | Anonymous function `@(x,y)`, the `y' = F(x,y)` form | U2·L22, L24 | `day25_anonymous_function.m` |
+| 26 | A function file with inputs and outputs | U2 lab | `day26_function_file.m` |
+| 27 | Applying a function across a matrix; vectorised vs loop | U1·L2 | `day27_function_on_matrix.m` |
+| 28 | Slope as a derivative, evaluating `F(x,y)` numerically | U2·L22, L24 | `day28_slope_derivative.m` |
+| 29 | Euler stepping written by hand with a `for` loop | U2·L24 | `day29_euler_method.m` |
+| 30 | Step size and error; the same problem through `ode45` | U2·L25 | `day30_step_size_ode45.m` |
+| 31 | Higher-order ODE to a first-order system, state vector | U2·L27 | `day31_state_space_conversion.m` |
+| 32 | Falling object with gravity and drag, terminal velocity | U2·L29–30 | `day32_falling_object_drag.m` |
+| 33 | Impulse response of a first-order linear ODE | U2·L26, L28 | `day33_impulse_response.m` |
+| 34 | RC circuit charging ODE | U2·L32 | `day34_rc_circuit.m` |
+| 35 | Mass–spring–damper system | U2·L34 | `day35_mass_spring_damper.m` |
+| 36 | Coupled satellite/orbital ODEs, two states | U2·L31 | `day36_orbital_ode.m` |
+| 37 | `fminbnd` one-variable optimisation | U2·L36, L38 | `day37_fminbnd.m` |
+| 38 | Taylor series approximation and truncation error | U2·L37 | `day38_taylor_series.m` |
+| 39 | `rng`, `rand`, `randn`; sampling a vitals vector | U3·L40 | `day39_random_sampling.m` |
+| 40 | `mean`, `var`, `std`, `median`, checked against the hand formula | U3·L41, L43 | `day40_descriptive_stats.m` |
+| 41 | `histogram` / `histfit`, `normpdf` / `normcdf` | U3·L39–40 | `day41_distributions.m` |
+| 42 | Sum of independent random variables, discrete convolution with `conv` | U3·L44–45 | `day42_convolution_discrete.m` |
+| 43 | Continuous convolution, numerical integration with `trapz` | U3·L44–45 | `day43_convolution_continuous.m` |
+| 44 | A state vector as a column, `norm` for normalisation, complex amplitudes | U4·L47–48 | `day44_qubit_state_vector.m` |
+| 45 | Bra–ket: inner product `psi'*phi`, outer product and projector | U4·L49 | `day45_braket_products.m` |
+| 46 | Two-qubit tensor product with `kron` | U4·L50 | `day46_tensor_product_kron.m` |
+| 47 | Measurement probability `abs(c)^2`, applying a gate matrix | U4·L50 | `day47_measurement_probability.m` |
+| 48 | Confusion matrix and accuracy from a prediction vector | U3 + MedAI | `day48_confusion_matrix.m` |
+| 49 | Least-squares model fit on a vitals table | U1 + U2 | `day49_least_squares_fit.m` |
+| 50 | Composite: ODE model, parameter sweep, plotted result | U2 | `day50_capstone_ode_model.m` |
+
+Days 1 and 2 (variables and the workspace) were completed before this repository existed, so
+they are not archived here. The ladder starts being archived at Day 3.
+
+## How a day is added
+
+1. The exercise is attempted in MATLAB and the answer checked from a screenshot.
+
+2. The script goes in as `dayNN_<topic>.m`, with the exact Command Window output appended as a
+   `%% Command Window` comment block, so the file proves what it prints.
+
+3. This table is updated with the file name.
+
+4. The commit message names the day, the rung and the MIS anchor, for example:
+   `Day 3 (rung 3, U1·L3): data types, char vs string`.
+
+## Running a file
+
+```matlab
+% in MATLAB, from the repository root
+run('day03_datatypes.m')
+```
