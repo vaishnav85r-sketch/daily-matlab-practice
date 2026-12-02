@@ -14,5 +14,16 @@ whos
 clear hrRest
 who
 
-%% Command Window - not archived
-% The original output was not saved. Re-run this file and paste it here.
+%% Command Window - as recorded in the posted result of 2026-11-30
+% The exact table spacing is MATLAB's own and depends on the version; the
+% values below are the ones recorded on the day.
+%
+%   whos listed:
+%     tempC    1x4    32 bytes    double
+%     hrRest   1x1     8 bytes    double
+%
+%   who listed only:
+%     tempC
+%
+% The first run opened with `clc, clearvars`. clearvars deletes variables, it
+% does not clear the window, so line 1 became a bare `clc` and the run repeated.
