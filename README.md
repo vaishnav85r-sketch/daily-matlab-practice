@@ -64,8 +64,10 @@ no real patient data of any kind appears in this repository.
 | 49 | Least-squares model fit on a vitals table | U1 + U2 | `day49_least_squares_fit.m` |
 | 50 | Composite: ODE model, parameter sweep, plotted result | U2 | `day50_capstone_ode_model.m` |
 
-Days 1 and 2 (variables and the workspace) were completed before this repository existed, so
-they are not archived here. The ladder starts being archived at Day 3.
+Days 1 and 2 (variables and the workspace) were practised before this repository existed. Their
+files are reconstructed from the practice log: the code is exactly what is recorded, but the
+Command Window output of the original runs was never saved, so those output blocks are marked
+`not archived` rather than filled in with invented text.
 
 ## How a day is added
 
