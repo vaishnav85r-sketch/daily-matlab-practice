@@ -18,7 +18,7 @@ no real patient data of any kind appears in this repository.
 | 3 | `class`, char vs string, `num2str`, `str2double`, `sprintf`, `strlength` | U1·L3 | `day03_datatypes.m` |
 | 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | `day04_semicolon_continuation.m` |
 | 5 | Row and column vectors, colon operator, `linspace` | U1·L2–3 | `day05_vectors_linspace.m` |
-| 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `day06_matrices.m` |
+| 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `feature_matrix_06.m` |
 | 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `day07_elementwise.m` |
 | 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | `day08_indexing.m` |
 | 9 | `dot`, `norm`, testing orthogonality | U1·L11 | `day09_dot_norm.m` |
