@@ -19,7 +19,7 @@ no real patient data of any kind appears in this repository.
 | 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | `day04_semicolon_continuation.m` |
 | 5 | Row and column vectors, colon operator, `linspace` | U1·L2–3 | `day05_vectors_linspace.m` |
 | 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `feature_matrix_06.m` |
-| 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `day07_elementwise.m` |
+| 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `element_wise_07.m` |
 | 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | `day08_indexing.m` |
 | 9 | `dot`, `norm`, testing orthogonality | U1·L11 | `day09_dot_norm.m` |
 | 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | `day10_rank_rref.m` |
@@ -73,7 +73,8 @@ Command Window output of the original runs was never saved, so those output bloc
 
 1. The exercise is attempted in MATLAB and the answer checked from a screenshot.
 
-2. The script goes in as `dayNN_<topic>.m`, with the exact Command Window output appended as a
+2. The script goes in as `<topic>_NN.m` (letter first — a MATLAB script name must be a valid
+   identifier, so a `dayNN` prefix is refused), with the exact Command Window output appended as a
    `%% Command Window` comment block, so the file proves what it prints.
 
 3. This table is updated with the file name.
