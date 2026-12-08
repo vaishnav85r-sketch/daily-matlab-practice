@@ -21,7 +21,7 @@ no real patient data of any kind appears in this repository.
 | 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `feature_matrix_06.m` |
 | 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `element_wise_07.m` |
 | 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | `vitals_indexing_08.m` |
-| 9 | `dot`, `norm`, testing orthogonality | U1·L11 | `day09_dot_norm.m` |
+| 9 | `dot`, `norm`, testing orthogonality by a zero dot product | U1·L11 | `orthogonality_09.m` |
 | 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | `day10_rank_rref.m` |
 | 11 | Independence test: stack vectors, compare `rank` with the count | U1·L4–6 | `day11_independence.m` |
 | 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | `day12_solve_linear_system.m` |
