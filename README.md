@@ -23,7 +23,7 @@ no real patient data of any kind appears in this repository.
 | 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | `vitals_indexing_08.m` |
 | 9 | `dot`, `norm`, testing orthogonality by a zero dot product | U1·L11 | `orthogonality_09.m` |
 | 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | `rank_solvability_10.m` |
-| 11 | Independence test: stack vectors, compare `rank` with the count | U1·L4–6 | `day11_independence.m` |
+| 11 | Independence test: stack vectors as columns, compare `rank` with the column count | U1·L4–6 | `independence_11.m` |
 | 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | `day12_solve_linear_system.m` |
 | 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | `day13_projection.m` |
 | 14 | 2D rotation matrices, applied to points and plotted | U1·L14–15 | `day14_rotation_matrices.m` |
