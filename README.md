@@ -25,7 +25,7 @@ no real patient data of any kind appears in this repository.
 | 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | `rank_solvability_10.m` |
 | 11 | Independence test: stack vectors as columns, compare `rank` with the column count | U1·L4–6 | `independence_11.m` |
 | 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | `backslash_solve_12.m` |
-| 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | `day13_projection.m` |
+| 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | `projection_13.m` |
 | 14 | 2D rotation matrices, applied to points and plotted | U1·L14–15 | `day14_rotation_matrices.m` |
 | 15 | Characteristic equation `det(A - lam*I)`, then `eig` | U1·L16 | `day15_eigenvalues.m` |
 | 16 | Verifying `A*v = lam*v`, interpreting the eigenpair | U1·L17–18 | `day16_eigen_verify.m` |
