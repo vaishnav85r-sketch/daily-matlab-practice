@@ -9,23 +9,55 @@ Each file is the exercise as I wrote it, with the Command Window output pasted a
 as a comment block. All patients, readings and doses are synthetic and invented for practice;
 no real patient data of any kind appears in this repository.
 
-## Ladder (50 rungs)
+## Curriculum
+
+The days completed so far, with the file each one produced.
 
 | Day | Topic | MIS anchor | File |
 |---|---|---|---|
-| 1 | Variables, `;` vs no semicolon, `ans` | U1·L3 | `day01_variables.m` |
-| 2 | `clc`, `who` / `whos` / `clear` | U1·L3 | `day02_workspace.m` |
-| 3 | `class`, char vs string, `num2str`, `str2double`, `sprintf`, `strlength` | U1·L3 | `day03_datatypes.m` |
-| 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | `day04_semicolon_continuation.m` |
-| 5 | Row and column vectors, colon operator, `linspace` | U1·L2–3 | `day05_vectors_linspace.m` |
-| 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | `feature_matrix_06.m` |
-| 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | `element_wise_07.m` |
-| 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | `vitals_indexing_08.m` |
-| 9 | `dot`, `norm`, testing orthogonality by a zero dot product | U1·L11 | `orthogonality_09.m` |
-| 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | `rank_solvability_10.m` |
-| 11 | Independence test: stack vectors as columns, compare `rank` with the column count | U1·L4–6 | `independence_11.m` |
-| 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | `backslash_solve_12.m` |
-| 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | `projection_13.m` |
+| 1 | Variables, `;` vs no semicolon, `ans` | U1·L3 | [`day01_variables.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/day01_variables.m) |
+| 2 | `clc`, `who` / `whos` / `clear` | U1·L3 | [`day02_workspace.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/day02_workspace.m) |
+| 3 | `class`, char vs string, `num2str`, `str2double`, `sprintf`, `strlength` | U1·L3 | [`day03_datatypes.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/day03_datatypes.m) |
+| 4 | Comma vs semicolon on one line, `...` continuation, `%` comments | U1·L3 | [`day04_semicolon_continuation.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/day04_semicolon_continuation.m) |
+| 5 | Row and column vectors, colon operator, `linspace` | U1·L2–3 | [`day05_vectors_linspace.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/day05_vectors_linspace.m) |
+| 6 | Building a matrix with `[ ]`, `size`, `numel`, transpose | U1·L2–3 | [`feature_matrix_06.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/feature_matrix_06.m) |
+| 7 | Element-wise `.*`, `./`, `.^` against `*` | U1·L2 | [`element_wise_07.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/element_wise_07.m) |
+| 8 | Indexing single elements, whole rows and columns, `end` | U1·L3 | [`vitals_indexing_08.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/vitals_indexing_08.m) |
+| 9 | `dot`, `norm`, testing orthogonality by a zero dot product | U1·L11 | [`orthogonality_09.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/orthogonality_09.m) |
+| 10 | `rank` and `rref`; what rank says about solvability | U1·L7–8 | [`rank_solvability_10.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/rank_solvability_10.m) |
+| 11 | Independence test: stack vectors as columns, compare `rank` with the column count | U1·L4–6 | [`independence_11.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/independence_11.m) |
+| 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | [`backslash_solve_12.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/backslash_solve_12.m) |
+| 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | [`projection_13.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/projection_13.m) |
+
+## Progress log
+
+| Day | Date | Topic | Result | Post |
+|---|---|---|---|---|
+| 1 | 2026-11-29 | Variables, `;` vs no semicolon, `ans` | Correct, first attempt | [post](https://www.linkedin.com/posts/vaishnav-nivas-s-438b57431_matlab-medicalai-healthtech-activity-7532879488481927168-_mRz) |
+| 2 | 2026-11-30 | `clc`, `who` / `whos` / `clear` | Correct, first attempt | [post](https://www.linkedin.com/posts/vaishnav-nivas-s-438b57431_matlab-medicalai-healthtech-activity-7533133500028211200-Q3rm) |
+| 3 | 2026-12-01 | `class`, char vs string, `sprintf`, `strlength` | Correct, after two slips | [post](https://www.linkedin.com/posts/vaishnav-nivas-s-438b57431_matlab-medicalai-healthtech-activity-7533429343583277056-kQKc) |
+| 4 | 2026-12-02 | Comma vs semicolon, `...` continuation, `%` comments | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7533837501531246592) |
+| 5 | 2026-12-03 | Row and column vectors, colon operator, `linspace` | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7534193599979196416) |
+| 6 | 2026-12-04 | Building a matrix with `[ ]`, `size`, `numel`, transpose | Correct, second attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7534557497127419904) |
+| 7 | 2026-12-06 | Element-wise `.*`, `./`, `.^` | Correct | [post](https://www.linkedin.com/feed/update/urn:li:share:7535365639390232576) |
+| 8 | 2026-12-07 | Indexing single elements, whole rows and columns, `end` | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7535607216637353985) |
+| 9 | 2026-12-08 | `dot`, `norm`, testing orthogonality | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7535963172478881793) |
+| 10 | 2026-12-09 | `rank` and `rref`, solvability | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7536434431075688449) |
+| 11 | 2026-12-13 | Independence test: `rank` vs column count | Correct, third attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7537869007056510976) |
+| 12 | 2026-12-14 | Solving `A*x = b` with the backslash operator, residual | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538244774756245504) |
+| 13 | 2026-12-15 | Projection onto an orthonormal basis | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538546511304065024) |
+
+A dash in the Post column means the post URL was not recorded, not that no post exists.
+
+Days 1 and 2 (variables and the workspace) were practised before this repository existed. Their
+files are reconstructed from the practice log: the code is exactly what is recorded, but the
+Command Window output of the original runs was never saved, so those output blocks are marked
+`not archived` rather than filled in with invented text.
+
+## Planned (days 14–50)
+
+| Day | Topic | MIS anchor | Planned file |
+|---|---|---|---|
 | 14 | 2D rotation matrices, applied to points and plotted | U1·L14–15 | `day14_rotation_matrices.m` |
 | 15 | Characteristic equation `det(A - lam*I)`, then `eig` | U1·L16 | `day15_eigenvalues.m` |
 | 16 | Verifying `A*v = lam*v`, interpreting the eigenpair | U1·L17–18 | `day16_eigen_verify.m` |
@@ -64,11 +96,6 @@ no real patient data of any kind appears in this repository.
 | 49 | Least-squares model fit on a vitals table | U1 + U2 | `day49_least_squares_fit.m` |
 | 50 | Composite: ODE model, parameter sweep, plotted result | U2 | `day50_capstone_ode_model.m` |
 
-Days 1 and 2 (variables and the workspace) were practised before this repository existed. Their
-files are reconstructed from the practice log: the code is exactly what is recorded, but the
-Command Window output of the original runs was never saved, so those output blocks are marked
-`not archived` rather than filled in with invented text.
-
 ## How a day is added
 
 1. The exercise is attempted in MATLAB and the answer checked from a screenshot.
@@ -77,9 +104,13 @@ Command Window output of the original runs was never saved, so those output bloc
    identifier, so a `dayNN` prefix is refused), with the exact Command Window output appended as a
    `%% Command Window` comment block, so the file proves what it prints.
 
-3. This table is updated with the file name.
+3. Three rows move together in the same commit: the file, its row in **Curriculum** with the file
+   link, and its row in **Progress log**; the day's row is deleted from **Planned**.
 
-4. The commit message names the day, the rung and the MIS anchor, for example:
+4. The Post column of the progress log is filled in a second commit, once the post exists and its
+   URL can be read from the log.
+
+5. The commit message names the day, the rung and the MIS anchor, for example:
    `Day 3 (rung 3, U1·L3): data types, char vs string`.
 
 ## Running a file
