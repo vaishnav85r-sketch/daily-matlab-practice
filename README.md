@@ -47,7 +47,7 @@ The days completed so far, with the file each one produced.
 | 11 | 2026-12-13 | Independence test: `rank` vs column count | Correct, third attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7537869007056510976) |
 | 12 | 2026-12-14 | Solving `A*x = b` with the backslash operator, residual | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538244774756245504) |
 | 13 | 2026-12-15 | Projection onto an orthonormal basis | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538546511304065024) |
-| 14 | 2026-12-16 | 2D rotation matrices, applied to a matrix of points and plotted | Correct, after fixing indexing and plotting | [post](https://www.linkedin.com/feed/update/urn:li:share:7538954300278968320) |
+| 14 | 2026-12-16 | 2D rotation matrices, applied to a matrix of points and plotted | Correct, after fixing indexing and plotting | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538955141832667136) |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
