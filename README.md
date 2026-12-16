@@ -28,6 +28,7 @@ The days completed so far, with the file each one produced.
 | 11 | Independence test: stack vectors as columns, compare `rank` with the column count | U1·L4–6 | [`independence_11.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/independence_11.m) |
 | 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | [`backslash_solve_12.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/backslash_solve_12.m) |
 | 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | [`projection_13.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/projection_13.m) |
+| 14 | 2D rotation matrices, applied to a whole matrix of points and plotted | U1·L14–15 | [`rotation_14.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/rotation_14.m) |
 
 ## Progress log
 
@@ -46,6 +47,7 @@ The days completed so far, with the file each one produced.
 | 11 | 2026-12-13 | Independence test: `rank` vs column count | Correct, third attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7537869007056510976) |
 | 12 | 2026-12-14 | Solving `A*x = b` with the backslash operator, residual | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538244774756245504) |
 | 13 | 2026-12-15 | Projection onto an orthonormal basis | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538546511304065024) |
+| 14 | 2026-12-16 | 2D rotation matrices, applied to a matrix of points and plotted | Correct, after fixing indexing and plotting | — |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -58,7 +60,6 @@ Command Window output of the original runs was never saved, so those output bloc
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 14 | 2D rotation matrices, applied to points and plotted | U1·L14–15 | `day14_rotation_matrices.m` |
 | 15 | Characteristic equation `det(A - lam*I)`, then `eig` | U1·L16 | `day15_eigenvalues.m` |
 | 16 | Verifying `A*v = lam*v`, interpreting the eigenpair | U1·L17–18 | `day16_eigen_verify.m` |
 | 17 | `svd`, singular values, low-rank reconstruction and its error | U1·L19–20 | `day17_svd.m` |
