@@ -29,6 +29,7 @@ The days completed so far, with the file each one produced.
 | 12 | Solving `A*x = b` with the backslash operator, residual | U1·L8 | [`backslash_solve_12.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/backslash_solve_12.m) |
 | 13 | Projection onto a vector and onto an orthonormal basis | U1·L11–13 | [`projection_13.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/projection_13.m) |
 | 14 | 2D rotation matrices, applied to a whole matrix of points and plotted | U1·L14–15 | [`rotation_14.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/rotation_14.m) |
+| 15 | Characteristic equation `det(A - lam*I)` = 0, `poly` / `roots`, then `eig` | U1·L16 | [`eigenvalue_15.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/eigenvalue_15.m) |
 
 ## Progress log
 
@@ -48,6 +49,7 @@ The days completed so far, with the file each one produced.
 | 12 | 2026-12-14 | Solving `A*x = b` with the backslash operator, residual | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538244774756245504) |
 | 13 | 2026-12-15 | Projection onto an orthonormal basis | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538546511304065024) |
 | 14 | 2026-12-16 | 2D rotation matrices, applied to a matrix of points and plotted | Correct, after fixing indexing and plotting | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538955141832667136) |
+| 15 | 2026-12-17 | Characteristic equation, `poly` / `roots`, then `eig` | Correct, after adding the `fprintf` line | POST_PLACEHOLDER |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -60,7 +62,6 @@ Command Window output of the original runs was never saved, so those output bloc
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 15 | Characteristic equation `det(A - lam*I)`, then `eig` | U1·L16 | `day15_eigenvalues.m` |
 | 16 | Verifying `A*v = lam*v`, interpreting the eigenpair | U1·L17–18 | `day16_eigen_verify.m` |
 | 17 | `svd`, singular values, low-rank reconstruction and its error | U1·L19–20 | `day17_svd.m` |
 | 18 | Basis extraction with `orth` and `null`, pivot columns | U1·L9–10 | `day18_basis_orth_null.m` |
