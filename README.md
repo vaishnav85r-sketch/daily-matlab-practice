@@ -51,7 +51,7 @@ The days completed so far, with the file each one produced.
 | 13 | 2026-12-15 | Projection onto an orthonormal basis | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:share:7538546511304065024) |
 | 14 | 2026-12-16 | 2D rotation matrices, applied to a matrix of points and plotted | Correct, after fixing indexing and plotting | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538955141832667136) |
 | 15 | 2026-12-17 | Characteristic equation, `poly` / `roots`, then `eig` | Correct, after adding the `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539242855697952768) |
-| 16 | 2026-12-18 | Verifying `A*v = lam*v`, tolerance test with `norm`, reading the eigenpair | Correct, after unsilencing `Av`, `lamv` and `d` | POST_PLACEHOLDER |
+| 16 | 2026-12-18 | Verifying `A*v = lam*v`, tolerance test with `norm`, reading the eigenpair | Correct, after unsilencing `Av`, `lamv` and `d` | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707180501934081) |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
