@@ -31,6 +31,7 @@ The days completed so far, with the file each one produced.
 | 14 | 2D rotation matrices, applied to a whole matrix of points and plotted | U1·L14–15 | [`rotation_14.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/rotation_14.m) |
 | 15 | Characteristic equation `det(A - lam*I)` = 0, `poly` / `roots`, then `eig` | U1·L16 | [`eigenvalue_15.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/eigenvalue_15.m) |
 | 16 | Verifying `A*v = lam*v` for a claimed eigenpair, tolerance test, reading the eigenpair | U1·L17–18 | [`eigenpair_check_16.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/eigenpair_check_16.m) |
+| 17 | `svd` singular values; `orth` / `null` basis extraction and the redundancy it exposes | U1·L19–20, L9–10 | [`svd_basis_17.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/svd_basis_17.m) |
 
 ## Progress log
 
@@ -52,6 +53,7 @@ The days completed so far, with the file each one produced.
 | 14 | 2026-12-16 | 2D rotation matrices, applied to a matrix of points and plotted | Correct, after fixing indexing and plotting | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538955141832667136) |
 | 15 | 2026-12-17 | Characteristic equation, `poly` / `roots`, then `eig` | Correct, after adding the `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539242855697952768) |
 | 16 | 2026-12-18 | Verifying `A*v = lam*v`, tolerance test with `norm`, reading the eigenpair | Correct, after unsilencing `Av`, `lamv` and `d` | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707180501934081) |
+| 17 | 2026-12-19 | `svd` singular values, `orth` / `null` basis extraction, redundant ECG leads | Correct, after adding the closing `fprintf` line | — |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -64,8 +66,6 @@ Command Window output of the original runs was never saved, so those output bloc
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 17 | `svd`, singular values, low-rank reconstruction and its error | U1·L19–20 | `day17_svd.m` |
-| 18 | Basis extraction with `orth` and `null`, pivot columns | U1·L9–10 | `day18_basis_orth_null.m` |
 | 19 | CR decomposition: columns times rows from the `rref` pivots | U1·L12–13 | `day19_cr_decomposition.m` |
 | 20 | `subplot`, labels, legend, title; plotting a feature matrix | U1 labs | `day20_subplot_plotting.m` |
 | 21 | `for` loop, accumulating a sum | U2·L24 | `day21_for_loop.m` |
