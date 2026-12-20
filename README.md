@@ -55,7 +55,7 @@ The days completed so far, with the file each one produced.
 | 15 | 2026-12-17 | Characteristic equation, `poly` / `roots`, then `eig` | Correct, after adding the `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539242855697952768) |
 | 16 | 2026-12-18 | Verifying `A*v = lam*v`, tolerance test with `norm`, reading the eigenpair | Correct, after unsilencing `Av`, `lamv` and `d` | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707180501934081) |
 | 17 | 2026-12-19 | `svd` singular values, `orth` / `null` basis extraction, redundant ECG leads | Correct, after adding the closing `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539939462663852032) |
-| 18 | 2026-12-20 | CR decomposition and `subplot`: a redundant fourth feature rebuilt from the pivot columns | Correct, after fixing `v` to `V` (case-sensitive, a stale variable hid it) | POSTURL |
+| 18 | 2026-12-20 | CR decomposition and `subplot`: a redundant fourth feature rebuilt from the pivot columns | Correct, after fixing `v` to `V` (case-sensitive, a stale variable hid it) | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540381092558647296) |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
