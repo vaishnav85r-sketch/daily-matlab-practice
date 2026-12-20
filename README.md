@@ -32,6 +32,7 @@ The days completed so far, with the file each one produced.
 | 15 | Characteristic equation `det(A - lam*I)` = 0, `poly` / `roots`, then `eig` | U1·L16 | [`eigenvalue_15.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/eigenvalue_15.m) |
 | 16 | Verifying `A*v = lam*v` for a claimed eigenpair, tolerance test, reading the eigenpair | U1·L17–18 | [`eigenpair_check_16.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/eigenpair_check_16.m) |
 | 17 | `svd` singular values; `orth` / `null` basis extraction and the redundancy it exposes | U1·L19–20, L9–10 | [`svd_basis_17.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/svd_basis_17.m) |
+| 18 | CR decomposition: pivot columns times the `rref` rows, then `subplot` to compare a measured feature with its rebuild | U1·L12–13, L5/L15/L18 | [`cr_subplot_18.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/cr_subplot_18.m) |
 
 ## Progress log
 
@@ -54,6 +55,7 @@ The days completed so far, with the file each one produced.
 | 15 | 2026-12-17 | Characteristic equation, `poly` / `roots`, then `eig` | Correct, after adding the `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539242855697952768) |
 | 16 | 2026-12-18 | Verifying `A*v = lam*v`, tolerance test with `norm`, reading the eigenpair | Correct, after unsilencing `Av`, `lamv` and `d` | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539707180501934081) |
 | 17 | 2026-12-19 | `svd` singular values, `orth` / `null` basis extraction, redundant ECG leads | Correct, after adding the closing `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539939462663852032) |
+| 18 | 2026-12-20 | CR decomposition and `subplot`: a redundant fourth feature rebuilt from the pivot columns | Correct, after fixing `v` to `V` (case-sensitive, a stale variable hid it) | POSTURL |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -62,12 +64,10 @@ files are reconstructed from the practice log: the code is exactly what is recor
 Command Window output of the original runs was never saved, so those output blocks are marked
 `not archived` rather than filled in with invented text.
 
-## Planned (days 17–50)
+## Planned (days 21–50)
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 19 | CR decomposition: columns times rows from the `rref` pivots | U1·L12–13 | `day19_cr_decomposition.m` |
-| 20 | `subplot`, labels, legend, title; plotting a feature matrix | U1 labs | `day20_subplot_plotting.m` |
 | 21 | `for` loop, accumulating a sum | U2·L24 | `day21_for_loop.m` |
 | 22 | `while` loop with a stopping tolerance | U2·L24–25 | `day22_while_loop.m` |
 | 23 | `if` / `elseif` / `else` on a reading | U2–U3 | `day23_if_else.m` |
