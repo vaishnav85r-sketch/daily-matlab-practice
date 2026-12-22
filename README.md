@@ -34,6 +34,7 @@ The days completed so far, with the file each one produced.
 | 17 | `svd` singular values; `orth` / `null` basis extraction and the redundancy it exposes | U1·L19–20, L9–10 | [`svd_basis_17.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/svd_basis_17.m) |
 | 18 | CR decomposition: pivot columns times the `rref` rows, then `subplot` to compare a measured feature with its rebuild | U1·L12–13, L5/L15/L18 | [`cr_subplot_18.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/cr_subplot_18.m) |
 | 19 | `for` loop accumulating a sum; `while` loop that stops at the first reading crossing a threshold | U2·L24–25 | [`loop_dose_19.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/loop_dose_19.m) |
+| 20 | `if` / `elseif` / `else` thresholding a reading, inside a `for` loop that counts the abnormal ones | U2·L24 + U3·L43 | [`triage_count_20.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/triage_count_20.m) |
 
 ## Progress log
 
@@ -58,6 +59,7 @@ The days completed so far, with the file each one produced.
 | 17 | 2026-12-19 | `svd` singular values, `orth` / `null` basis extraction, redundant ECG leads | Correct, after adding the closing `fprintf` line | [post](https://www.linkedin.com/feed/update/urn:li:share:7539939462663852032) |
 | 18 | 2026-12-20 | CR decomposition and `subplot`: a redundant fourth feature rebuilt from the pivot columns | Correct, after fixing `v` to `V` (case-sensitive, a stale variable hid it) | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540381092558647296) |
 | 19 | 2026-12-21 | `for` loop summing a heart-rate vector; `while` loop counting readings below 38 °C | Correct, after indexing `temp(k)` in the `while` condition | [post](https://www.linkedin.com/feed/update/urn:li:share:7540846525082685440) |
+| 20 | 2026-12-22 | `if` / `elseif` / `else` labels on a vector of SpO2 readings, and a loop that counts the abnormal ones | Correct, after removing a dead `elseif` branch that swallowed every reading below 90 | — |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -70,8 +72,6 @@ Command Window output of the original runs was never saved, so those output bloc
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 23 | `if` / `elseif` / `else` on a reading | U2–U3 | `day23_if_else.m` |
-| 24 | Loop plus `if` to count abnormal readings | U3·L43 | `day24_loop_flag_abnormal.m` |
 | 25 | Anonymous function `@(x,y)`, the `y' = F(x,y)` form | U2·L22, L24 | `day25_anonymous_function.m` |
 | 26 | A function file with inputs and outputs | U2 lab | `day26_function_file.m` |
 | 27 | Applying a function across a matrix; vectorised vs loop | U1·L2 | `day27_function_on_matrix.m` |
