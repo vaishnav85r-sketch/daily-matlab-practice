@@ -61,7 +61,7 @@ The days completed so far, with the file each one produced.
 | 18 | 2026-12-20 | CR decomposition and `subplot`: a redundant fourth feature rebuilt from the pivot columns | Correct, after fixing `v` to `V` (case-sensitive, a stale variable hid it) | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7540381092558647296) |
 | 19 | 2026-12-21 | `for` loop summing a heart-rate vector; `while` loop counting readings below 38 °C | Correct, after indexing `temp(k)` in the `while` condition | [post](https://www.linkedin.com/feed/update/urn:li:share:7540846525082685440) |
 | 20 | 2026-12-22 | `if` / `elseif` / `else` labels on a vector of SpO2 readings, and a loop that counts the abnormal ones | Correct, after removing a dead `elseif` branch that swallowed every reading below 90 | [post](https://www.linkedin.com/feed/update/urn:li:share:7541033064127217664) |
-| 21 | 2026-12-24 | Anonymous function for the rate of change and a local function for the decay of a one-compartment dose | Correct, after moving the `end` that had swallowed the call and fixing the rate and percentage | - |
+| 21 | 2026-12-24 | Anonymous function for the rate of change and a local function for the decay of a one-compartment dose | Correct, after moving the `end` that had swallowed the call and fixing the rate and percentage | [post](https://www.linkedin.com/feed/update/urn:li:share:7541767322194300928) |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
