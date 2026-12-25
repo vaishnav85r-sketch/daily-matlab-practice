@@ -36,6 +36,7 @@ The days completed so far, with the file each one produced.
 | 19 | `for` loop accumulating a sum; `while` loop that stops at the first reading crossing a threshold | U2·L24–25 | [`loop_dose_19.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/loop_dose_19.m) |
 | 20 | `if` / `elseif` / `else` thresholding a reading, inside a `for` loop that counts the abnormal ones | U2·L24 + U3·L43 | [`triage_count_20.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/triage_count_20.m) |
 | 21 | Anonymous function `@(t,c)` for the rate of change, and a local function with three inputs and one output for the decay | U2·L22, L24 | [`decay_function_21.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/decay_function_21.m) |
+| 22 | Applying a function across a whole vector: one vectorised call against a `for` loop, and the slope as a derivative | U1·L2 + U2·L22, L24 | [`slope_matrix_22.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/slope_matrix_22.m) |
 
 ## Progress log
 
@@ -62,6 +63,7 @@ The days completed so far, with the file each one produced.
 | 19 | 2026-12-21 | `for` loop summing a heart-rate vector; `while` loop counting readings below 38 °C | Correct, after indexing `temp(k)` in the `while` condition | [post](https://www.linkedin.com/feed/update/urn:li:share:7540846525082685440) |
 | 20 | 2026-12-22 | `if` / `elseif` / `else` labels on a vector of SpO2 readings, and a loop that counts the abnormal ones | Correct, after removing a dead `elseif` branch that swallowed every reading below 90 | [post](https://www.linkedin.com/feed/update/urn:li:share:7541033064127217664) |
 | 21 | 2026-12-24 | Anonymous function for the rate of change and a local function for the decay of a one-compartment dose | Correct, after moving the `end` that had swallowed the call and fixing the rate and percentage | [post](https://www.linkedin.com/feed/update/urn:li:share:7541767322194300928) |
+| 22 | 2026-12-25 | Anonymous function applied to a whole SpO2 vector, the same slopes built by a `for` loop, and the slope read as a rate of fall per minute | Correct, first attempt | — |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -74,8 +76,6 @@ Command Window output of the original runs was never saved, so those output bloc
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 27 | Applying a function across a matrix; vectorised vs loop | U1·L2 | `day27_function_on_matrix.m` |
-| 28 | Slope as a derivative, evaluating `F(x,y)` numerically | U2·L22, L24 | `day28_slope_derivative.m` |
 | 29 | Euler stepping written by hand with a `for` loop | U2·L24 | `day29_euler_method.m` |
 | 30 | Step size and error; the same problem through `ode45` | U2·L25 | `day30_step_size_ode45.m` |
 | 31 | Higher-order ODE to a first-order system, state vector | U2·L27 | `day31_state_space_conversion.m` |
