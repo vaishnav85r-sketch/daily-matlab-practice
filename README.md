@@ -65,7 +65,7 @@ The days completed so far, with the file each one produced.
 | 20 | 2026-12-22 | `if` / `elseif` / `else` labels on a vector of SpO2 readings, and a loop that counts the abnormal ones | Correct, after removing a dead `elseif` branch that swallowed every reading below 90 | [post](https://www.linkedin.com/feed/update/urn:li:share:7541033064127217664) |
 | 21 | 2026-12-24 | Anonymous function for the rate of change and a local function for the decay of a one-compartment dose | Correct, after moving the `end` that had swallowed the call and fixing the rate and percentage | [post](https://www.linkedin.com/feed/update/urn:li:share:7541767322194300928) |
 | 22 | 2026-12-25 | Anonymous function applied to a whole SpO2 vector, the same slopes built by a `for` loop, and the slope read as a rate of fall per minute | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542177467541880832) |
-| 23 | 2026-12-26 | Euler by hand at h = 1 and h = 0.25 on a cooling fever, then `ode45` on the same rule, and the two errors | Correct, after fixing the anonymous function's `*`, storing the new `T`, resetting `T` before the second run and running 20 steps | POSTLINK |
+| 23 | 2026-12-26 | Euler by hand at h = 1 and h = 0.25 on a cooling fever, then `ode45` on the same rule, and the two errors | Correct, after fixing the anonymous function's `*`, storing the new `T`, resetting `T` before the second run and running 20 steps | — |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
