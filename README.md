@@ -37,6 +37,7 @@ The days completed so far, with the file each one produced.
 | 20 | `if` / `elseif` / `else` thresholding a reading, inside a `for` loop that counts the abnormal ones | U2·L24 + U3·L43 | [`triage_count_20.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/triage_count_20.m) |
 | 21 | Anonymous function `@(t,c)` for the rate of change, and a local function with three inputs and one output for the decay | U2·L22, L24 | [`decay_function_21.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/decay_function_21.m) |
 | 22 | Applying a function across a whole vector: one vectorised call against a `for` loop, and the slope as a derivative | U1·L2 + U2·L22, L24 | [`slope_matrix_22.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/slope_matrix_22.m) |
+| 23 | Euler stepping by hand in a `for` loop at two step sizes, and the error against `ode45` | U2·L24–25 | [`euler_ode45_23.m`](https://github.com/vaishnav85r-sketch/daily-matlab-practice/blob/main/euler_ode45_23.m) |
 
 ## Progress log
 
@@ -64,6 +65,7 @@ The days completed so far, with the file each one produced.
 | 20 | 2026-12-22 | `if` / `elseif` / `else` labels on a vector of SpO2 readings, and a loop that counts the abnormal ones | Correct, after removing a dead `elseif` branch that swallowed every reading below 90 | [post](https://www.linkedin.com/feed/update/urn:li:share:7541033064127217664) |
 | 21 | 2026-12-24 | Anonymous function for the rate of change and a local function for the decay of a one-compartment dose | Correct, after moving the `end` that had swallowed the call and fixing the rate and percentage | [post](https://www.linkedin.com/feed/update/urn:li:share:7541767322194300928) |
 | 22 | 2026-12-25 | Anonymous function applied to a whole SpO2 vector, the same slopes built by a `for` loop, and the slope read as a rate of fall per minute | Correct, first attempt | [post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542177467541880832) |
+| 23 | 2026-12-26 | Euler by hand at h = 1 and h = 0.25 on a cooling fever, then `ode45` on the same rule, and the two errors | Correct, after fixing the anonymous function's `*`, storing the new `T`, resetting `T` before the second run and running 20 steps | POSTLINK |
 
 A dash in the Post column means the post URL was not recorded, not that no post exists.
 
@@ -76,8 +78,6 @@ Command Window output of the original runs was never saved, so those output bloc
 
 | Day | Topic | MIS anchor | Planned file |
 |---|---|---|---|
-| 29 | Euler stepping written by hand with a `for` loop | U2·L24 | `day29_euler_method.m` |
-| 30 | Step size and error; the same problem through `ode45` | U2·L25 | `day30_step_size_ode45.m` |
 | 31 | Higher-order ODE to a first-order system, state vector | U2·L27 | `day31_state_space_conversion.m` |
 | 32 | Falling object with gravity and drag, terminal velocity | U2·L29–30 | `day32_falling_object_drag.m` |
 | 33 | Impulse response of a first-order linear ODE | U2·L26, L28 | `day33_impulse_response.m` |
